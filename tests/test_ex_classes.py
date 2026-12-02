@@ -1,4 +1,3 @@
-from codigo.Sistema_Pagamento import Diretor
 from codigo.ex_classes import *
 
 
